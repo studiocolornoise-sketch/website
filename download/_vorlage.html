@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<!--
+  VORLAGE für eine Download-Detailseite.
+  1. Diese Datei kopieren und umbenennen, z. B. download/02-calathea.html
+     (nur Kleinbuchstaben, Zahlen und Bindestriche).
+  2. Die drei Stellen mit TITEL und DATEINAME.pdf ersetzen.
+  3. Die PDF in den Ordner downloads/ legen.
+  Link zum Teilen: https://studiocolornoise.com/download/02-calathea.html
+-->
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TITEL · Studio Color Noise</title>
+<meta name="theme-color" content="#f3efe6">
+<style>
+@font-face{font-family:Montserrat;font-weight:500;font-display:swap;src:url(../fonts/montserrat-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Montserrat;font-weight:700;font-display:swap;src:url(../fonts/montserrat-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Montserrat;font-weight:800;font-display:swap;src:url(../fonts/montserrat-latin-800-normal.woff2) format("woff2")}
+*{box-sizing:border-box;margin:0}
+body{font-family:Montserrat,system-ui,sans-serif;background:#f3efe6;color:#161616;min-height:100vh;display:flex;flex-direction:column;-webkit-font-smoothing:antialiased}
+main{flex:1;display:flex;flex-direction:column;justify-content:center;width:100%;max-width:460px;margin:0 auto;padding:56px 20px}
+h1{font-weight:800;font-size:1.6rem;line-height:1.2;text-align:center;margin-bottom:28px}
+.btn{display:block;text-align:center;background:#161616;color:#fff;text-decoration:none;font-weight:700;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;padding:18px;border-radius:99px;transition:transform .15s}
+.btn:hover,.btn:focus-visible{transform:translateY(-2px)}
+footer{padding:0 20px 32px;text-align:center;font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;font-weight:500}
+footer a{color:inherit;margin:0 8px;white-space:nowrap}
+:focus-visible{outline:3px solid #161616;outline-offset:3px}
+</style>
+</head>
+<body>
+<main>
+<h1>TITEL</h1>
+<a class="btn" href="../downloads/DATEINAME.pdf" download>PDF laden</a>
+</main>
+<footer><a href="../">Studio Color Noise</a>·<a href="../impressum.html">Impressum</a>·<a href="../datenschutz.html">Datenschutz</a></footer>
+</body>
+</html>
